@@ -1,0 +1,14 @@
+START
+FOR n ← 2 TO 100 DO
+  SET primeNumber ← True
+  FOR i ← 2 TO n - 1 DO
+    IF n MOD i == 0 THEN
+      SET primeNumber ← False
+      BREAK
+    ENDIF
+  ENDFOR
+  IF primeNumber == True THEN
+    PRINT n
+  ENDIF
+ENDFOR
+END
